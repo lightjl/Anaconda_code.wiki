@@ -44,6 +44,7 @@ index： 0表示指定日期开始的第一天，-1表示当前价格
 ## Stock_Base.get_yjbb_df(year)
 返回某年所有股票的业绩报表
 来源东方财富网
+[返回列含义](https://github.com/lightjl/Anaconda_code/wiki/get_yjbb_df%EF%BC%88%E8%BF%94%E5%9B%9E%E5%88%97%E5%90%AB%E4%B9%89%EF%BC%89)
 ```
 year：2017 (int)
 返回：dataframe：业绩报表（年报）
