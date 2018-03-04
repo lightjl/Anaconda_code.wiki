@@ -1,7 +1,7 @@
 # Stock_Base
 
 ## Stock_Base.jsonForcast(code)
-
+机构对股票的预测，不直接调用，使用nprgForcast
 ```
 code:6位股票代码
 下载并返回json，存放在./data/forcast/目录
@@ -25,7 +25,7 @@ dataType：'profit', 'report', 'growth'：利润、年报、增长报表
 ```
 
 ## Stock_Base.price_df(date, code)
-
+返回指定时间起的复权价格dateframe
 ```
 date：'2017-01-25'
 code：6位股票代码
@@ -33,7 +33,7 @@ code：6位股票代码
 ```
 
 ## Stock_Base.price_after_report(date, code, index)
-
+返回从指定日期开始的第n天价格（前复权）
 ```
 date：'2017-01-25'
 code：6位股票代码
@@ -42,7 +42,7 @@ index： 0表示指定日期开始的第一天，-1表示当前价格
 ```
 
 ## Stock_Base.get_yjbb_df(year)
-
+返回某年所有股票的业绩报表
 来源东方财富网
 ```
 year：2017 (int)
