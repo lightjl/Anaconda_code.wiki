@@ -25,7 +25,7 @@ dataType：'profit', 'report', 'growth'：利润、年报、增长报表
 ```
 
 ## Stock_Base.price_df(date, code)
-返回指定时间起的复权价格dateframe
+返回指定时间起的复权价格dateframe, 最早时间’2015-06-18‘
 ```
 date：'2017-01-25'
 code：6位股票代码
