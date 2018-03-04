@@ -1,4 +1,4 @@
-# Stock_Base
+
 
 ## Stock_Base.jsonForcast(code)
 机构对股票的预测，不直接调用，使用nprgForcast
