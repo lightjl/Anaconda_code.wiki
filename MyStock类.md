@@ -1,4 +1,4 @@
-## MyStock.__init__(yearEnd)
+## `MyStock.__init__(yearEnd)`
 
 ```
 yearEnd: 回测的最后一年
